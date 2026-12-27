@@ -1,5 +1,5 @@
 /* 離線快取。版本由 build.mjs 依內容自動產生；內容一改，瀏覽器就會抓新的一份。 */
-const VERSION = 'neuro-lab-83935784ac';
+const VERSION = 'neuro-lab-7f291b4a77';
 const ASSETS = ["./","./index.html","./manifest.webmanifest","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png"];
 
 self.addEventListener('install', e => {
