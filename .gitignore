@@ -1,0 +1,13 @@
+# 公開的儲存庫只放網頁本身。
+# 使用說明.md 有小測驗的答案，學生看得到公開儲存庫，所以不上傳；原始檔也留在本機。
+*
+!.gitignore
+!.gitattributes
+!.nojekyll
+!README.md
+!index.html
+!manifest.webmanifest
+!sw.js
+!preview.png
+!icons/
+!icons/*.png
